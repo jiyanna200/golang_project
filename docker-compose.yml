@@ -1,0 +1,51 @@
+services:
+
+  calc-service:
+    build: ./calc-service
+    ports:
+      - "8080:8080"
+
+  notes-service:
+    build: ./notes-services
+    ports:
+      - "8081:8080"
+
+  student-service:
+    build: ./student-service
+    ports:
+      - "8082:8080"
+
+  login-service:
+    build: ./login-service
+    ports:
+      - "8083:8080"
+
+  temp-converter:
+    build: ./temp-converter
+    ports:
+      - "8084:8080"
+
+  evenodd-service:
+    build: ./evenodd-service
+    ports:
+      - "8085:8080"
+
+  bmi-service:
+    build: ./bmi-service
+    ports:
+      - "8086:8080"
+
+  salary-service:
+    build: ./salary-service
+    ports:
+      - "8087:8080"
+
+  todo-service:
+    build: ./todo-service
+    ports:
+      - "8088:8080"
+
+  employee-service:
+    build: ./employee-service
+    ports:
+      - "8089:8080"
